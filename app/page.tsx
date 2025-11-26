@@ -9,9 +9,9 @@ export default function HomePage() {
     <div className="min-h-screen bg-background pb-20 md:pb-0">
       <Navigation />
 
-      <main className="container py-4 md:py-8">
+      <main className="py-4 md:py-8 w-full max-w-screen-xl mx-auto px-4">
         <div className="mb-6 md:mb-8">
-          <h1 className="text-2xl md:text-3xl font-bold text-balance mb-2">Welcome back, Alex</h1>
+          <h1 className="text-2xl md:text-3xl font-bold text-balance mb-2">Bienvenido, Walter</h1>
           <p className="text-muted-foreground text-pretty text-sm md:text-base">
             Continue your learning journey and track your progress
           </p>
@@ -20,12 +20,12 @@ export default function HomePage() {
         <div className="grid gap-4 grid-cols-2 lg:grid-cols-4 mb-6 md:mb-8">
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-xs md:text-sm font-medium">Active Paths</CardTitle>
+              <CardTitle className="text-xs md:text-sm font-medium">Materias inscritas este semestre</CardTitle>
               <BookOpen className="h-4 w-4 text-muted-foreground" />
             </CardHeader>
             <CardContent>
-              <div className="text-xl md:text-2xl font-bold">3</div>
-              <p className="text-xs text-muted-foreground">+1 from last week</p>
+              <div className="text-xl md:text-2xl font-bold">5</div>
+              <p className="text-xs text-muted-foreground">Materias de 1ro, 3ro y 4to semestre</p>
             </CardContent>
           </Card>
 
@@ -42,7 +42,7 @@ export default function HomePage() {
 
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-xs md:text-sm font-medium">Completion Rate</CardTitle>
+              <CardTitle className="text-xs md:text-sm font-medium">Progreso de la carrera</CardTitle>
               <Target className="h-4 w-4 text-muted-foreground" />
             </CardHeader>
             <CardContent>
@@ -53,12 +53,12 @@ export default function HomePage() {
 
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
-              <CardTitle className="text-xs md:text-sm font-medium">Streak</CardTitle>
+              <CardTitle className="text-xs md:text-sm font-medium">Racha</CardTitle>
               <TrendingUp className="h-4 w-4 text-muted-foreground" />
             </CardHeader>
             <CardContent>
               <div className="text-xl md:text-2xl font-bold">12 days</div>
-              <p className="text-xs text-muted-foreground">Keep it up!</p>
+              <p className="text-xs text-muted-foreground">Sigue asi!</p>
             </CardContent>
           </Card>
         </div>

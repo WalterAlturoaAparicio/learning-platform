@@ -97,7 +97,7 @@ export default function LearningPathsPage() {
     <div className="min-h-screen bg-background">
       <Navigation />
 
-      <main className="container py-8">
+      <main className="py-8 w-full max-w-screen-xl mx-auto px-4">
         <div className="mb-8">
           <h1 className="text-3xl font-bold text-balance mb-2">Learning Paths</h1>
           <p className="text-muted-foreground text-pretty">
