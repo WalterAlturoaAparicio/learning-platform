@@ -1,0 +1,210 @@
+{
+  "courseId": "calculo-diferencial",
+  "title": "Cálculo Diferencial",
+  "description": "Curso introductorio completo de cálculo diferencial, desde funciones hasta aplicaciones.",
+  "topics": [
+    {
+      "id": "funciones-y-modelos",
+      "title": "Funciones y Modelos",
+      "lessons": [
+        {
+          "id": "lesson-1",
+          "title": "Introducción a las Funciones",
+          "description": "Qué es una función, cómo se representa y cómo identificar si algo es una función.",
+          "order": 1,
+          "sections": [
+            {
+              "type": "text",
+              "title": "Definición",
+              "content": "Una función relaciona un conjunto de entradas con un único valor de salida para cada una. Es un mecanismo que toma un valor y devuelve otro."
+            },
+            {
+              "type": "image",
+              "src": "/data/images/lesson1/funcion.png",
+              "alt": "Diagrama entrada → función → salida"
+            },
+            {
+              "type": "text",
+              "title": "Dominio y Rango",
+              "content": "El dominio es el conjunto de valores permitidos para la entrada. El rango son los posibles valores de salida."
+            },
+            {
+              "type": "image",
+              "src": "/data/images/lesson1/dominio-rango.png",
+              "alt": "Representación visual de dominio y rango"
+            },
+            {
+              "type": "text",
+              "title": "Formas de representar funciones",
+              "content": "Una función puede representarse mediante una tabla, una fórmula o un gráfico."
+            },
+            {
+              "type": "table",
+              "title": "Temperatura de una habitación por hora",
+              "columns": ["Hora", "Temperatura (°F)"],
+              "rows": [
+                ["0:00", "58"],
+                ["1:00", "54"],
+                ["2:00", "53"],
+                ["3:00", "52"],
+                ["4:00", "52"],
+                ["5:00", "55"],
+                ["6:00", "60"],
+                ["7:00", "64"],
+                ["8:00", "72"],
+                ["9:00", "75"],
+                ["10:00", "78"],
+                ["11:00", "80"],
+                ["12:00", "84"]
+              ]
+            },
+            {
+              "type": "image",
+              "src": "/data/images/lesson1/grafico-temp.png",
+              "alt": "Gráfico temperatura vs. hora"
+            },
+            {
+              "type": "code",
+              "language": "math",
+              "content": "f(x) = 2x - 1"
+            },
+            {
+              "type": "code",
+              "language": "math",
+              "content": "f(x) = x^2 + 2"
+            },
+            {
+              "type": "text",
+              "title": "Prueba de la línea vertical",
+              "content": "Si una línea vertical corta la gráfica en más de un punto, entonces la relación no es una función."
+            },
+            {
+              "type": "exercise",
+              "question": "¿La gráfica de un círculo pasa la prueba de la línea vertical?",
+              "answer": "No. Una línea vertical intersecta al círculo en dos puntos."
+            }
+          ]
+        },
+        {
+          "id": "1-2-funciones-tramos",
+          "title": "Funciones por tramos y catálogo básico",
+          "description": "Valor absoluto, simetría, funciones pares e impares.",
+          "teacherType": "visual",
+          "order": 2
+        },
+        {
+          "id": "1-3-catalogo-basico",
+          "title": "Catálogo de funciones básicas",
+          "description": "Polinomios, racionales, trigonométricas.",
+          "teacherType": "practico",
+          "order": 3
+        },
+        {
+          "id": "1-4-transformaciones",
+          "title": "Transformaciones de funciones",
+          "description": "Desplazamientos y estiramientos.",
+          "teacherType": "visual",
+          "order": 4
+        },
+        {
+          "id": "1-5-algebra",
+          "title": "Álgebra de funciones",
+          "description": "Suma, resta, producto, composición.",
+          "teacherType": "teorico",
+          "order": 5
+        },
+        {
+          "id": "1-6-exponenciales",
+          "title": "Funciones exponenciales",
+          "description": "Modelación, leyes, número e.",
+          "teacherType": "visual",
+          "order": 6
+        },
+        {
+          "id": "1-7-inversas",
+          "title": "Función inversa",
+          "description": "Recta horizontal, gráfica de inversas.",
+          "teacherType": "practico",
+          "order": 7
+        },
+        {
+          "id": "1-8-logaritmicas",
+          "title": "Funciones logarítmicas",
+          "description": "Leyes, cambio de base, log natural.",
+          "teacherType": "teorico",
+          "order": 8
+        },
+        {
+          "id": "1-9-trig-inversas",
+          "title": "Funciones trigonométricas inversas",
+          "description": "Seno inverso, coseno inverso, tangente inversa.",
+          "teacherType": "visual",
+          "order": 9
+        }
+      ]
+    },
+
+    {
+      "id": "limites-y-derivadas",
+      "title": "Límites y Derivadas",
+      "lessons": [
+        {
+          "id": "2-1-intro-limites",
+          "title": "Límite de una función",
+          "description": "Definición intuitiva, gráficos, tablas.",
+          "teacherType": "teorico",
+          "order": 1
+        },
+        {
+          "id": "2-2-calculo-limites",
+          "title": "Cálculo de límites",
+          "description": "Reglas básicas, compresión, tramos.",
+          "teacherType": "practico",
+          "order": 2
+        },
+        {
+          "id": "2-3-continuidad",
+          "title": "Continuidad",
+          "description": "Tipos, teoremas básicos, valor intermedio.",
+          "teacherType": "teorico",
+          "order": 3
+        },
+        {
+          "id": "2-4-limites-inf",
+          "title": "Límites con infinito",
+          "description": "Asíntotas verticales y horizontales.",
+          "teacherType": "visual",
+          "order": 4
+        },
+        {
+          "id": "2-5-tangentes",
+          "title": "Tangentes y razones de cambio",
+          "description": "Velocidades, interpretaciones.",
+          "teacherType": "practico",
+          "order": 5
+        },
+        {
+          "id": "2-6-def-derivada",
+          "title": "Definición de derivada",
+          "description": "Pendiente, razón de cambio.",
+          "teacherType": "teorico",
+          "order": 6
+        },
+        {
+          "id": "2-7-derivada-funcion",
+          "title": "La derivada como función",
+          "description": "Continuidad, diferenciabilidad.",
+          "teacherType": "practico",
+          "order": 7
+        },
+        {
+          "id": "2-8-interpretaciones",
+          "title": "Qué dice f' y f'' de f",
+          "description": "Aplicaciones y análisis.",
+          "teacherType": "motivacional",
+          "order": 8
+        }
+      ]
+    }
+  ]
+}
